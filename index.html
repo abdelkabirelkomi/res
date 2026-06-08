@@ -1,0 +1,77 @@
+# 🍔 CasaBites — Template Site Fast Food Marocain
+
+## 📁 Structure des fichiers
+
+```
+casabites/
+│
+├── index.html          ← Page principale (structure HTML)
+│
+├── css/
+│   └── style.css       ← Tous les styles et couleurs
+│
+└── js/
+    ├── menu-data.js    ← ✏️ VOTRE FICHIER À MODIFIER (menu, offres, avis)
+    └── main.js         ← Logique du site (ne pas modifier sauf si dev)
+```
+
+---
+
+## ✏️ Comment modifier le site ?
+
+### 1. Changer le numéro WhatsApp
+Ouvrez `js/menu-data.js` et modifiez la ligne :
+```js
+whatsappNumber: "212600000000",  // ← mettez votre numéro ici
+```
+
+### 2. Ajouter / modifier un plat du menu
+Dans `js/menu-data.js`, trouvez `MENU_ITEMS` et ajoutez ou modifiez :
+```js
+{
+  emoji:     "🥪",             // emoji du plat
+  name:      "Mon Nouveau Plat",
+  desc:      "Description courte du plat...",
+  price:     25,               // prix en DH
+  cat:       "sandwich",       // sandwich | tacos | pizza | boissons
+  badge:     "new",            // hot | new | pop | "" (vide = pas de badge)
+  badgeText: "Nouveau",
+  featured:  false,            // true = grande carte (1 seul par menu)
+},
+```
+
+### 3. Modifier les offres
+Dans `js/menu-data.js`, trouvez `OFFERS` et changez les prix, noms, descriptions.
+
+### 4. Modifier les avis clients
+Dans `js/menu-data.js`, trouvez `REVIEWS` et changez les noms, textes, localisations.
+
+### 5. Changer les couleurs
+Ouvrez `css/style.css`, les couleurs sont tout en haut :
+```css
+--gold:    #D4A017;   /* couleur dorée */
+--red:     #C1272D;   /* rouge accent */
+--dark:    #0F0A00;   /* fond principal */
+```
+
+### 6. Changer l'adresse et les horaires
+Dans `index.html`, cherchez les commentaires `✏️ MODIFIEZ ICI` et changez le texte.
+
+---
+
+## 🚀 Comment ouvrir le site ?
+
+1. Ouvrez le dossier `casabites/` dans VS Code
+2. Faites un clic droit sur `index.html`
+3. Sélectionnez **"Open with Live Server"** (installez l'extension Live Server si besoin)
+
+Ou simplement double-cliquez sur `index.html` pour l'ouvrir dans le navigateur.
+
+---
+
+## 📱 Compatible mobile ?
+Oui ! Le site est 100% responsive et optimisé pour téléphone.
+
+---
+
+*Template créé pour présentation client — © 2025 CasaBites*

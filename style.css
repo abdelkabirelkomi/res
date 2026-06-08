@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CasaBites – Fast Food Marocain</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION BAR
+  ════════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">Casa<span>Bites</span></div>
+    <div class="nav-links">
+      <a href="#accueil" class="active">Accueil</a>
+      <a href="#menu">Menu</a>
+      <a href="#offres">Offres</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════════ -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg"></div>
+    <div class="hero-ring"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag">🔥 Ouvert Maintenant · Casablanca</div>
+
+      <h1 class="hero-title">
+        <span class="gold">Casa</span><span class="red">Bites</span>
+      </h1>
+
+      <p class="hero-sub">Fast Food Marocain Authentique</p>
+      <p class="hero-arabic">🫓 أكل بلدي بنعم وسريع 🌮</p>
+
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">Voir le Menu</a>
+        <a href="#offres" class="btn-secondary">Nos Offres</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">15+</div>
+        <div class="stat-label">Plats disponibles</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">⭐ 4.9</div>
+        <div class="stat-label">Note client</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">30 min</div>
+        <div class="stat-label">Livraison rapide</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MENU SECTION
+  ════════════════════════════════════════════ -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag">🍽️ Notre Menu</div>
+        <h2 class="section-title">Choisissez<br>Votre Plat</h2>
+      </div>
+
+      <!-- Filter Buttons — categories come from menu-data.js -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">Tout</button>
+        <button class="filter-tab" data-filter="sandwich">Sandwichs</button>
+        <button class="filter-tab" data-filter="tacos">Tacos</button>
+        <button class="filter-tab" data-filter="pizza">Pizza</button>
+        <button class="filter-tab" data-filter="boissons">Boissons</button>
+      </div>
+
+      <!-- Cards injected here by main.js -->
+      <div class="menu-grid" id="menuGrid"></div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       OFFRES / PROMOTIONS
+  ════════════════════════════════════════════ -->
+  <section class="offers-section" id="offres">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">💥 Promotions</div>
+        <h2 class="section-title">Nos Meilleures<br>Offres du Jour</h2>
+      </div>
+    </div>
+
+    <!-- Offer cards injected here by main.js -->
+    <div class="offers-scroll" id="offersScroll"></div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       HOW TO ORDER
+  ════════════════════════════════════════════ -->
+  <section class="how-section" id="comment">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">⚡ Simple & Rapide</div>
+        <h2 class="section-title">Comment<br>Commander ?</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Choisissez vos plats</div>
+            <div class="step-desc">Parcourez notre menu et appuyez sur le "+" pour ajouter vos plats. Sandwichs, tacos, pizzas — tout est frais et fait à la commande.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Commandez sur WhatsApp</div>
+            <div class="step-desc">Appuyez sur le bouton "Commander" en bas. Votre commande est envoyée automatiquement sur notre WhatsApp. On vous répond en moins d'une minute.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Livraison en 30 min</div>
+            <div class="step-desc">Votre commande est préparée fraîche et livrée directement chez vous. Paiement à la livraison, simple et sans stress.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       REVIEWS / AVIS
+  ════════════════════════════════════════════ -->
+  <section class="reviews-section" id="avis">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">❤️ Avis Clients</div>
+        <h2 class="section-title">Ce Qu'ils<br>Disent de Nous</h2>
+      </div>
+      <!-- Review cards injected by main.js -->
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT & INFO
+  ════════════════════════════════════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">📞 Nous Trouver</div>
+        <h2 class="section-title">Infos &<br>Contact</h2>
+      </div>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-icon">📍</div>
+          <div>
+            <div class="info-label">Adresse</div>
+            <!-- ✏️ MODIFIEZ ICI votre adresse -->
+            <div class="info-val">123 Rue Mohammed V, Casablanca</div>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">🕐</div>
+          <div>
+            <div class="info-label">Horaires</div>
+            <!-- ✏️ MODIFIEZ ICI vos horaires -->
+            <div class="info-val">Lun – Sam : 11h à 23h · Dim : 12h à 22h</div>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">📱</div>
+          <div>
+            <div class="info-label">Téléphone / WhatsApp</div>
+            <!-- ✏️ MODIFIEZ ICI votre numéro -->
+            <div class="info-val">+212 6XX XXX XXX</div>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">🛵</div>
+          <div>
+            <div class="info-label">Livraison</div>
+            <!-- ✏️ MODIFIEZ ICI les conditions de livraison -->
+            <div class="info-val">Gratuite dès 60 DH · Zone: 5 km autour</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WhatsApp CTA Button -->
+      <a href="#" class="cta-whatsapp" id="whatsappBtn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Commander sur WhatsApp
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-logo">Casa<span>Bites</span></div>
+    <div class="footer-tagline">Fast Food Marocain · Fait avec ❤️ à Casablanca</div>
+    <div class="footer-links">
+      <a href="#accueil">Accueil</a>
+      <a href="#menu">Menu</a>
+      <a href="#offres">Offres</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 CasaBites. Tous droits réservés.</div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       FLOATING CART BUTTON
+  ════════════════════════════════════════════ -->
+  <button class="fab" id="fabBtn">
+    🛒 Commander
+    <div class="fab-badge" id="fabBadge">0</div>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="cart-toast" id="cartToast">✅ Ajouté !</div>
+
+  <!-- ═══════════════════════════════════════════
+       SCRIPTS — load data first, then main logic
+  ════════════════════════════════════════════ -->
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
